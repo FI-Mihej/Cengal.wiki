@@ -315,12 +315,12 @@ async def coro_async(a: int, b: int) -> int:
 
 def main_green(i: Interface):
     for True:
-        coro_green(1, 2)
+        coro_green(i, 1, 2)
 
 
 async def main_async(i: Interface):
     for True:
-        await coro_async(1, 2)
+        await coro_async(i, 1, 2)
 ```
 
 It is because an `await` keyword in Python does not return execution back to the loop. And there is a common misunderstood among interviewed by me Senior Python Developers when developer thinks that an each `await` or even `async` keyword returns execution back to the loop which is not true.
