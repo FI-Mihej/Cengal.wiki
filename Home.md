@@ -4,6 +4,8 @@ Welcome to the Cengal wiki!
 
 * [Cengal Coroutines](https://github.com/FI-Mihej/Cengal/wiki/Cengal-Coroutines)
 * [Decorator which converts blocking code to concurrent code](https://github.com/FI-Mihej/Cengal/wiki/Decorator-which-converts-blocking-code-to-concurrent-code)
+* [Run concurently following components in a Single (!) Thread](https://github.com/FI-Mihej/Cengal/wiki/Run-concurently-following-components-in-a-Single-(!)-Thread)
+* [True Interprocess Shared Memory (Proof of Concepte Stage)](https://github.com/FI-Mihej/Cengal/wiki/True-Interprocess-Shared-Memory-(Proof-of-Concepte-Stage))
 
 # Cengal compatibility and requirements
 
